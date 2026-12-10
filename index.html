@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <!-- Segurança: a página só carrega os próprios arquivos. Liberados apenas o GA4 (Google)
+       e o painel de métricas (Cloudflare Workers), para quando forem ligados no config.js.
+       Se o painel ficar em outro endereço, inclua-o em connect-src. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.workers.dev; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- Prévia: fora do Google até o lançamento (os preços ainda estão em R$ 00,00). Remova esta linha ao lançar. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lantana Day · Dezembro</title>
+  <meta name="claude:search" content="Landing page de promoção de um dia da Farmácia Lantana, o Lantana Day de 15 de dezembro. Mostra seis produtos flutuando em azul-petróleo, com preço antigo riscado, cronômetro, janela de detalhes e botões de compra pelo WhatsApp. Página de oferta, vitrine de produtos, campanha de varejo.">
+
+  <meta name="description" content="Lantana Day, somente em 15/12 das 8h às 18h: Okralin, Santenergy, Pool de Enzimas, Shot Detox, Perfect Beauty Gummy Hialuronic e Kit Longevité com condição especial. Frete fixo de R$ 20 para todo o Brasil.">
+  <meta name="theme-color" content="#0a8790">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Lantana Day · Dezembro">
+  <meta property="og:description" content="Seis favoritos da Lantana com preço especial, somente em 15/12 das 8h às 18h. Frete fixo de R$ 20 para todo o Brasil.">
+  <meta property="og:url" content="https://marketingfarmacialantana-dev.github.io/lantana-day-dezembro/">
+  <meta property="og:image" content="https://marketingfarmacialantana-dev.github.io/lantana-day-dezembro/assets/img/og-lantana-day.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo Lantana Day com Okralin, Perfect Beauty Gummy, Espuma Calmante e PDRN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/img/icone-lantana-vazado.png">
+
+  <link rel="preload" href="assets/fonts/Sora-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Conso-LightItalic.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/img/okralin-sm.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="css/styles.css?v=10">
+  <script src="js/boot.js?v=10"></script>
+</head>
+<body>
+<a class="skip" href="#ofertas">Pular para as ofertas</a>
+
+<header class="topbar" id="topbar">
+  <div class="topbar__in">
+    <a class="topbar__logo" href="#topo" aria-label="Lantana Day, voltar ao início">
+      <img src="assets/img/logo-lantana-day-branco.webp" alt="Lantana Day" width="1436" height="849">
+    </a>
+    <nav class="topbar__nav" aria-label="Seções da página">
+      <a href="#ofertas">Ofertas</a>
+      <a href="#kit-longevite">Kit Longevité</a>
+      <a href="#frete">Frete</a>
+    </nav>
+    <a class="btn btn--line btn--sm" href="#ofertas" data-track="cta" data-item="topo-ver-ofertas">Ver ofertas</a>
+  </div>
+</header>
+
+<main id="topo">
+
+  <!-- ================= 01 · HERO · A CASCATA ================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__light" aria-hidden="true"></div>
+
+    <div class="hero__in">
+      <div class="hero__copy">
+        <p class="hero__edition" data-in style="--i:0">
+          <b>15 de dezembro</b><i aria-hidden="true"></i><span>das 8h às 18h</span>
+        </p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="mask"><img class="hero__logo" data-in style="--i:1" src="assets/img/logo-lantana-day-branco.webp" alt="Lantana Day" width="1436" height="849" fetchpriority="high"></span>
+        </h1>
+        <p class="hero__lead" data-in style="--i:3">Seis favoritos da Lantana com preço especial por um dia só. Escolha o seu e fale com a gente.</p>
+        <div class="hero__ctas" data-in style="--i:4">
+          <a class="btn btn--white" href="#ofertas" data-track="cta" data-item="hero-ver-ofertas">Ver as ofertas <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+          <a class="btn btn--line" data-wa="geral" data-track="cta" data-item="hero-whatsapp" href="https://api.whatsapp.com/send?phone=5531992250059"><svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4Z"/></svg><span><span class="hide-sm">Comprar pelo&nbsp;</span>WhatsApp</span></a>
+        </div>
+        <div class="hero__meta" data-in style="--i:5">
+          <div class="timer" data-timer>
+            <p class="timer__label"><span class="timer__dot" aria-hidden="true"></span><span data-timer-label>Começa em</span></p>
+            <p class="timer__cells" data-timer-cells aria-hidden="true">
+              <span class="timer__cell"><b data-t="d">00</b><small>dias</small></span>
+              <span class="timer__cell"><b data-t="h">00</b><small>horas</small></span>
+              <span class="timer__cell"><b data-t="m">00</b><small>min</small></span>
+              <span class="timer__cell"><b data-t="s">00</b><small>seg</small></span>
+            </p>
+            <p class="sr-only" data-timer-sr>Promoção somente em 15 de dezembro, das 8h às 18h.</p>
+          </div>
+          <ul class="lines" aria-label="Linhas em oferta">
+            <li><span class="dot dot--manip"></span>Manipulados</li>
+            <li><span class="dot dot--nutri"></span>Nutrition</li>
+            <li><span class="dot dot--longe"></span>Longevité</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Produtos em cascata (decorativos; cada um leva à sua oferta) -->
+      <div class="cascade" id="cascade" aria-hidden="true">
+        <a class="cascade__item" href="#okralin" tabindex="-1" data-track="produto" data-item="okralin" data-origem="hero" data-k=".95"><span class="cascade__float"><img src="assets/img/okralin-sm.webp" alt="" width="242" height="436" fetchpriority="high"></span></a>
+        <a class="cascade__item" href="#santenergy" tabindex="-1" data-track="produto" data-item="santenergy-30" data-origem="hero" data-k=".72"><span class="cascade__float"><img src="assets/img/santenergy-30-sm.webp" alt="" width="407" height="369" fetchpriority="high"></span></a>
+        <a class="cascade__item" href="#perfect-beauty" tabindex="-1" data-track="produto" data-item="perfect-beauty" data-origem="hero" data-k=".92"><span class="cascade__float"><img src="assets/img/perfect-beauty-sm.webp" alt="" width="236" height="412" fetchpriority="high"></span></a>
+        <a class="cascade__item" href="#kit-longevite" tabindex="-1" data-track="produto" data-item="kit-longevite" data-origem="hero" data-k=".92"><span class="cascade__float"><img src="assets/img/pdrn-sm.webp" alt="" width="207" height="480"></span></a>
+        <a class="cascade__item" href="#pool-de-enzimas" tabindex="-1" data-track="produto" data-item="pool-enzimas" data-origem="hero" data-k=".95"><span class="cascade__float"><img src="assets/img/pool-enzimas-sm.webp" alt="" width="244" height="436"></span></a>
+        <a class="cascade__item" href="#shot-detox" tabindex="-1" data-track="produto" data-item="shot-detox" data-origem="hero" data-k=".86"><span class="cascade__float"><img src="assets/img/shot-detox-sm.webp" alt="" width="341" height="447"></span></a>
+        <a class="cascade__item" href="#kit-longevite" tabindex="-1" data-track="produto" data-item="kit-longevite" data-origem="hero" data-k="1.3"><span class="cascade__float"><img src="assets/img/espuma-sm.webp" alt="" width="111" height="480"></span></a>
+        <a class="cascade__item" href="#santenergy" tabindex="-1" data-track="produto" data-item="santenergy-15" data-origem="hero" data-k=".6"><span class="cascade__float"><img src="assets/img/santenergy-15-sm.webp" alt="" width="498" height="307"></span></a>
+        <a class="cascade__item" href="#kit-longevite" tabindex="-1" data-track="produto" data-item="kit-longevite" data-origem="hero" data-k=".9"><span class="cascade__float"><img src="assets/img/ghkcu-sm.webp" alt="" width="191" height="449"></span></a>
+      </div>
+    </div>
+
+    <a class="hero__scroll" href="#ofertas" aria-label="Rolar até as ofertas"><span></span></a>
+  </section>
+
+  <!-- ================= 02 · VITRINE ================= -->
+  <section class="offers" id="ofertas" aria-labelledby="ofertas-title">
+    <header class="offers__head">
+      <p class="kicker" data-reveal><span class="dot dot--manip"></span>15/12 · das 8h às 18h</p>
+      <h2 id="ofertas-title" data-reveal>Seis favoritos.<br><em>Preço especial.</em></h2>
+      <p class="offers__lead" data-reveal>Valores válidos somente no dia 15 de dezembro, das 8h às 18h. Toque no produto para ver de perto.</p>
+    </header>
+
+    <div class="offers__grid">
+
+      <!-- 01 · Okralin -->
+      <article class="offer offer--okralin" id="okralin" data-reveal aria-labelledby="okralin-nome">
+        <button class="stage stage--manip" type="button" data-zoom="okralin" data-track="produto" data-item="okralin" data-origem="vitrine" aria-label="Ver Okralin de perto">
+          <span class="stage__num" aria-hidden="true">01</span>
+          <img class="stage__img" src="assets/img/okralin-sm.webp" srcset="assets/img/okralin-sm.webp 242w, assets/img/okralin.webp 484w" sizes="(min-width: 960px) 18vw, 44vw" alt="Frasco de Okralin 600 mg, 30 doses, Lantana Saúde Personalizada" width="242" height="436" loading="lazy">
+          <span class="stage__hint" aria-hidden="true">Ver de perto</span>
+        </button>
+        <div class="offer__info">
+          <p class="tag"><span class="dot dot--manip"></span>Manipulados</p>
+          <h3 class="offer__name" id="okralin-nome">Okralin</h3>
+          <p class="offer__spec">600 mg · 30 cápsulas</p>
+          <p class="offer__desc">Extrato de quiabo que ajuda no equilíbrio da glicemia e na saciedade.</p>
+          <button class="more" type="button" data-zoom="okralin" data-track="produto" data-item="okralin" data-origem="saiba-mais">Saiba mais sobre o produto</button>
+          <div class="deal"><p class="deal__de">de <s>R$&nbsp;126,90</s></p><p class="price" data-por="okralin" aria-label="por R$ 00,00"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">00</span><span class="price__cents">,00</span></p></div>
+          <a class="btn btn--teal" data-produto="okralin" data-track="compra" data-item="okralin" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 02 · Santenergy (duas quantidades) -->
+      <article class="offer offer--santenergy" id="santenergy" data-reveal aria-labelledby="santenergy-nome">
+        <div class="offer__head">
+          <p class="tag"><span class="dot dot--manip"></span>Manipulados · <span class="offer__num">02</span></p>
+          <h3 class="offer__name" id="santenergy-nome">Santenergy</h3>
+          <p class="offer__desc">Bebida energética em sachê para mais energia e disposição.</p>
+          <button class="more" type="button" data-zoom="santenergy-30" data-track="produto" data-item="santenergy-30" data-origem="saiba-mais">Saiba mais sobre o produto</button>
+          <p class="offer__spec">Escolha a quantidade:</p>
+        </div>
+        <div class="duo" role="list">
+          <div class="duo__opt" role="listitem">
+            <button class="stage stage--manip stage--wide" type="button" data-zoom="santenergy-30" data-track="produto" data-item="santenergy-30" data-origem="vitrine" aria-label="Ver Santenergy 30 unidades de perto">
+              <span class="stage__qty" aria-hidden="true">30</span>
+              <img class="stage__img" src="assets/img/santenergy-30-sm.webp" srcset="assets/img/santenergy-30-sm.webp 407w, assets/img/santenergy-30.webp 815w" sizes="(min-width: 960px) 24vw, 80vw" alt="Sachês Sant Energy Drink, embalagem com 30 sachês" width="407" height="369" loading="lazy">
+            </button>
+            <p class="duo__qty"><b>30</b> unidades</p>
+            <div class="deal"><p class="deal__de">de <s>R$&nbsp;298,90</s></p><p class="price" data-por="santenergy-30" aria-label="por R$ 00,00"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">00</span><span class="price__cents">,00</span></p></div>
+            <a class="btn btn--teal" data-produto="santenergy-30" data-track="compra" data-item="santenergy-30" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar 30 un. <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+          </div>
+          <div class="duo__opt" role="listitem">
+            <button class="stage stage--manip stage--wide" type="button" data-zoom="santenergy-15" data-track="produto" data-item="santenergy-15" data-origem="vitrine" aria-label="Ver Santenergy 15 unidades de perto">
+              <span class="stage__qty" aria-hidden="true">15</span>
+              <img class="stage__img" src="assets/img/santenergy-15-sm.webp" srcset="assets/img/santenergy-15-sm.webp 498w, assets/img/santenergy-15.webp 997w" sizes="(min-width: 960px) 24vw, 80vw" alt="Sachês Sant Energy Drink, embalagem com 15 sachês" width="498" height="307" loading="lazy">
+            </button>
+            <p class="duo__qty"><b>15</b> unidades</p>
+            <div class="deal"><p class="deal__de">de <s>R$&nbsp;181,90</s></p><p class="price" data-por="santenergy-15" aria-label="por R$ 00,00"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">00</span><span class="price__cents">,00</span></p></div>
+            <a class="btn btn--teal" data-produto="santenergy-15" data-track="compra" data-item="santenergy-15" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar 15 un. <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 · Pool de Enzimas -->
+      <article class="offer offer--pool" id="pool-de-enzimas" data-reveal aria-labelledby="pool-nome">
+        <button class="stage stage--manip-deep" type="button" data-zoom="pool-enzimas" data-track="produto" data-item="pool-enzimas" data-origem="vitrine" aria-label="Ver Pool de Enzimas de perto">
+          <span class="stage__num" aria-hidden="true">03</span>
+          <img class="stage__img" src="assets/img/pool-enzimas-sm.webp" srcset="assets/img/pool-enzimas-sm.webp 244w, assets/img/pool-enzimas.webp 488w" sizes="(min-width: 960px) 16vw, 44vw" alt="Frasco de Pool de Enzimas Digestivas, 30 doses, Lantana Saúde Personalizada" width="244" height="436" loading="lazy">
+          <span class="stage__hint" aria-hidden="true">Ver de perto</span>
+        </button>
+        <div class="offer__info">
+          <p class="tag"><span class="dot dot--manip"></span>Manipulados</p>
+          <h3 class="offer__name" id="pool-nome">Pool de Enzimas</h3>
+          <p class="offer__spec">Digestivas · 30 unidades</p>
+          <p class="offer__desc">Enzimas digestivas para mais leveza depois das refeições.</p>
+          <button class="more" type="button" data-zoom="pool-enzimas" data-track="produto" data-item="pool-enzimas" data-origem="saiba-mais">Saiba mais sobre o produto</button>
+          <div class="deal"><p class="deal__de">de <s>R$&nbsp;124,90</s></p><p class="price" data-por="pool-enzimas" aria-label="por R$ 00,00"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">00</span><span class="price__cents">,00</span></p></div>
+          <a class="btn btn--teal" data-produto="pool-enzimas" data-track="compra" data-item="pool-enzimas" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 04 · Shot Detox -->
+      <article class="offer offer--detox offer--row" id="shot-detox" data-reveal aria-labelledby="detox-nome">
+        <button class="stage stage--nutri" type="button" data-zoom="shot-detox" data-track="produto" data-item="shot-detox" data-origem="vitrine" aria-label="Ver Shot Detox de perto">
+          <span class="stage__num" aria-hidden="true">04</span>
+          <img class="stage__img" src="assets/img/shot-detox-sm.webp" srcset="assets/img/shot-detox-sm.webp 341w, assets/img/shot-detox.webp 683w" sizes="(min-width: 960px) 22vw, 60vw" alt="Pote de Shot Detox Green Lanfit, Lantana Nutrition" width="341" height="447" loading="lazy">
+          <span class="stage__hint" aria-hidden="true">Ver de perto</span>
+        </button>
+        <div class="offer__info">
+          <p class="tag"><span class="dot dot--nutri"></span>Lantana Nutrition</p>
+          <h3 class="offer__name" id="detox-nome">Shot Detox</h3>
+          <p class="offer__spec">Green Lanfit · sabor abacaxi com hortelã</p>
+          <p class="offer__desc">Shot verde em pó, prático para começar o dia cuidando de você.</p>
+          <button class="more" type="button" data-zoom="shot-detox" data-track="produto" data-item="shot-detox" data-origem="saiba-mais">Saiba mais sobre o produto</button>
+          <div class="deal"><p class="deal__de">de <s>R$&nbsp;149,90</s></p><p class="price" data-por="shot-detox" aria-label="por R$ 00,00"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">00</span><span class="price__cents">,00</span></p></div>
+          <a class="btn btn--teal" data-produto="shot-detox" data-track="compra" data-item="shot-detox" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 05 · Perfect Beauty Gummy Hialuronic -->
+      <article class="offer offer--beauty offer--row offer--rev" id="perfect-beauty" data-reveal aria-labelledby="beauty-nome">
+        <button class="stage stage--nutri-soft" type="button" data-zoom="perfect-beauty" data-track="produto" data-item="perfect-beauty" data-origem="vitrine" aria-label="Ver Perfect Beauty Gummy Hialuronic de perto">
+          <span class="stage__num" aria-hidden="true">05</span>
+          <img class="stage__img" src="assets/img/perfect-beauty-sm.webp" srcset="assets/img/perfect-beauty-sm.webp 236w, assets/img/perfect-beauty.webp 473w" sizes="(min-width: 960px) 18vw, 50vw" alt="Pote de Perfect Beauty Gummy Hyaluronic sabor frutas vermelhas, Lantana Nutrition" width="236" height="412" loading="lazy">
+          <span class="stage__hint" aria-hidden="true">Ver de perto</span>
+        </button>
+        <div class="offer__info">
+          <p class="tag"><span class="dot dot--nutri"></span>Lantana Nutrition</p>
+          <h3 class="offer__name" id="beauty-nome">Perfect Beauty Gummy <span>Hialuronic</span></h3>
+          <p class="offer__spec">Sabor frutas vermelhas · 30 gomas</p>
+          <p class="offer__desc">Gomas com ácido hialurônico para pele, cabelos e unhas.</p>
+          <button class="more" type="button" data-zoom="perfect-beauty" data-track="produto" data-item="perfect-beauty" data-origem="saiba-mais">Saiba mais sobre o produto</button>
+          <div class="deal"><p class="deal__de">de <s>R$&nbsp;155,00</s></p><p class="price" data-por="perfect-beauty" aria-label="por R$ 00,00"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">00</span><span class="price__cents">,00</span></p></div>
+          <a class="btn btn--teal" data-produto="perfect-beauty" data-track="compra" data-item="perfect-beauty" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+        </div>
+      </article>
+
+      <!-- Respiro editorial -->
+      <aside class="note" data-reveal aria-label="Sobre o Lantana Day">
+        <img src="assets/img/icone-lantana-vazado.png" alt="" width="1080" height="1080" loading="lazy">
+        <p>Fórmulas manipuladas, nutrição e dermocosmética.<em> Escolhidos pela equipe Lantana para cuidar de você.</em></p>
+      </aside>
+
+      <!-- 06 · Kit Longevité (faixa de destaque) -->
+      <article class="offer offer--kit" id="kit-longevite" data-reveal aria-labelledby="kit-nome">
+        <button class="kit__stage" type="button" data-zoom="kit-longevite" data-track="produto" data-item="kit-longevite" data-origem="vitrine" aria-label="Ver Kit Longevité de perto">
+          <span class="kit__halo" aria-hidden="true"></span>
+          <img class="kit__p kit__p--1" src="assets/img/espuma-sm.webp" srcset="assets/img/espuma-sm.webp 111w, assets/img/espuma.webp 223w" sizes="(min-width: 960px) 8vw, 18vw" alt="Espuma calmante 150 ml, Lantana Longevité" width="111" height="480" loading="lazy">
+          <img class="kit__p kit__p--2" src="assets/img/ghkcu-sm.webp" srcset="assets/img/ghkcu-sm.webp 191w, assets/img/ghkcu.webp 382w" sizes="(min-width: 960px) 14vw, 30vw" alt="GHK-Cu repair serum 30 ml, Lantana Longevité" width="191" height="449" loading="lazy">
+          <img class="kit__p kit__p--3" src="assets/img/pdrn-sm.webp" srcset="assets/img/pdrn-sm.webp 207w, assets/img/pdrn.webp 415w" sizes="(min-width: 960px) 14vw, 30vw" alt="PDRN glow serum 30 ml, Lantana Longevité" width="207" height="480" loading="lazy">
+          <span class="stage__hint" aria-hidden="true">Ver de perto</span>
+        </button>
+        <div class="kit__info">
+          <p class="tag tag--light"><span class="dot dot--longe"></span>Lantana Longevité · <span class="offer__num">06</span></p>
+          <h3 class="kit__name" id="kit-nome">Kit <em>Longevité</em></h3>
+          <p class="kit__desc">Limpar, reparar e devolver o viço à pele em três passos.</p>
+          <button class="more more--light" type="button" data-zoom="kit-longevite" data-track="produto" data-item="kit-longevite" data-origem="saiba-mais">Saiba mais sobre o kit</button>
+          <ul class="kit__items" aria-label="O que vem no kit">
+            <li><b>Espuma Calmante</b><span>limpeza suave · 150 ml</span></li>
+            <li><b>GHK-Cu</b><span>sérum reparador · 30 ml</span></li>
+            <li><b>PDRN</b><span>sérum de viço e brilho · 30 ml</span></li>
+          </ul>
+          <div class="deal deal--xl"><p class="deal__de">de <s>R$&nbsp;337,00</s></p><p class="price price--xl" data-por="kit-longevite" aria-label="por R$ 00,00"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">00</span><span class="price__cents">,00</span></p></div>
+          <a class="btn btn--white btn--lg" data-produto="kit-longevite" data-track="compra" data-item="kit-longevite" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar o kit <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ================= 03 · FRETE ================= -->
+  <section class="ship" id="frete" aria-labelledby="frete-title">
+    <h2 class="sr-only" id="frete-title">Condições de entrega</h2>
+
+    <div class="ship__in">
+      <div class="ship__br" data-reveal>
+        <p class="kicker kicker--light"><span class="dot dot--white"></span>Entrega para todo o Brasil</p>
+        <p class="ship__big" aria-label="Frete fixo de R$ 20"><span class="ship__cur">R$</span><span class="ship__num">20</span></p>
+        <p class="ship__line">Frete fixo, <em>seja qual for o seu estado.</em></p>
+      </div>
+
+      <svg class="ship__route" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true" data-reveal>
+        <path d="M4 96 C 140 96, 160 20, 300 30 S 470 100, 596 24"/>
+        <circle cx="596" cy="24" r="6"/>
+      </svg>
+
+      <div class="ship__mg" data-reveal>
+        <p class="ship__state" aria-hidden="true">MG</p>
+        <p class="kicker"><span class="dot dot--manip"></span>Minas Gerais</p>
+        <p class="ship__free">Frete grátis</p>
+        <p class="ship__cond" id="frete-mg-cond">em compras acima de <b>R$&nbsp;00,00</b>.</p>
+      </div>
+    </div>
+
+    <div class="ship__ticker" aria-hidden="true">
+      <div class="ship__track">
+        <span>AC</span><span>AL</span><span>AP</span><span>AM</span><span>BA</span><span>CE</span><span>DF</span><span>ES</span><span>GO</span><span>MA</span><span>MT</span><span>MS</span><span class="is-mg">MG</span><span>PA</span><span>PB</span><span>PR</span><span>PE</span><span>PI</span><span>RJ</span><span>RN</span><span>RS</span><span>RO</span><span>RR</span><span>SC</span><span>SP</span><span>SE</span><span>TO</span>
+        <span>AC</span><span>AL</span><span>AP</span><span>AM</span><span>BA</span><span>CE</span><span>DF</span><span>ES</span><span>GO</span><span>MA</span><span>MT</span><span>MS</span><span class="is-mg">MG</span><span>PA</span><span>PB</span><span>PR</span><span>PE</span><span>PI</span><span>RJ</span><span>RN</span><span>RS</span><span>RO</span><span>RR</span><span>SC</span><span>SP</span><span>SE</span><span>TO</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 04 · ÍNDICE / FECHAMENTO ================= -->
+  <section class="close" id="fale" aria-labelledby="fale-title">
+    <div class="close__in">
+      <div class="close__copy">
+        <p class="kicker" data-reveal><span class="dot dot--manip"></span>Resumo das ofertas · 15/12, das 8h às 18h</p>
+        <h2 class="close__title" id="fale-title" data-reveal>Escolheu o seu?<br><em>A gente te ajuda.</em></h2>
+        <p class="close__lead" data-reveal>Toque em “Comprar” no produto que você quer, ou fale com a equipe Lantana pelo WhatsApp para tirar dúvidas e montar o seu pedido.</p>
+        <div class="timer timer--light" data-timer data-reveal>
+          <p class="timer__label"><span class="timer__dot" aria-hidden="true"></span><span data-timer-label>Começa em</span></p>
+          <p class="timer__cells" data-timer-cells aria-hidden="true">
+            <span class="timer__cell"><b data-t="d">00</b><small>dias</small></span>
+            <span class="timer__cell"><b data-t="h">00</b><small>horas</small></span>
+            <span class="timer__cell"><b data-t="m">00</b><small>min</small></span>
+            <span class="timer__cell"><b data-t="s">00</b><small>seg</small></span>
+          </p>
+        </div>
+        <a class="btn btn--wa btn--lg" data-wa="geral" data-track="cta" data-item="fechamento-whatsapp" href="https://api.whatsapp.com/send?phone=5531992250059" data-reveal><svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4Z"/></svg>Comprar pelo WhatsApp</a>
+        <p class="trust" data-reveal><svg class="trust__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 4.8 3.4 9 8 10 4.6-1 8-5.2 8-10v-6l-8-3Z"/><path d="m8.5 12 2.4 2.4 4.6-4.8"/></svg><span>Sistema de gestão da qualidade certificado conforme a norma <b>ISO 9001</b>, pelo organismo TÜV NORD Brasil.</span></p>
+      </div>
+
+      <ul class="index" data-reveal aria-label="Resumo das ofertas">
+        <li>
+          <img class="index__img" src="assets/img/okralin-sm.webp" alt="" width="242" height="436" loading="lazy">
+          <p class="index__name">Okralin <small>600 mg · 30 cápsulas</small></p>
+          <p class="index__price"><s>R$&nbsp;126,90</s> <b data-por-txt="okralin">R$&nbsp;00,00</b></p>
+          <a class="index__buy" data-produto="okralin" data-track="compra" data-item="okralin" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Okralin">Comprar</a>
+        </li>
+        <li>
+          <img class="index__img" src="assets/img/santenergy-30-sm.webp" alt="" width="407" height="369" loading="lazy">
+          <p class="index__name">Santenergy <small>30 unidades</small></p>
+          <p class="index__price"><s>R$&nbsp;298,90</s> <b data-por-txt="santenergy-30">R$&nbsp;00,00</b></p>
+          <a class="index__buy" data-produto="santenergy-30" data-track="compra" data-item="santenergy-30" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Santenergy 30 unidades">Comprar</a>
+        </li>
+        <li>
+          <img class="index__img" src="assets/img/santenergy-15-sm.webp" alt="" width="498" height="307" loading="lazy">
+          <p class="index__name">Santenergy <small>15 unidades</small></p>
+          <p class="index__price"><s>R$&nbsp;181,90</s> <b data-por-txt="santenergy-15">R$&nbsp;00,00</b></p>
+          <a class="index__buy" data-produto="santenergy-15" data-track="compra" data-item="santenergy-15" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Santenergy 15 unidades">Comprar</a>
+        </li>
+        <li>
+          <img class="index__img" src="assets/img/pool-enzimas-sm.webp" alt="" width="244" height="436" loading="lazy">
+          <p class="index__name">Pool de Enzimas <small>30 unidades</small></p>
+          <p class="index__price"><s>R$&nbsp;124,90</s> <b data-por-txt="pool-enzimas">R$&nbsp;00,00</b></p>
+          <a class="index__buy" data-produto="pool-enzimas" data-track="compra" data-item="pool-enzimas" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Pool de Enzimas">Comprar</a>
+        </li>
+        <li>
+          <img class="index__img" src="assets/img/shot-detox-sm.webp" alt="" width="341" height="447" loading="lazy">
+          <p class="index__name">Shot Detox <small>Green Lanfit</small></p>
+          <p class="index__price"><s>R$&nbsp;149,90</s> <b data-por-txt="shot-detox">R$&nbsp;00,00</b></p>
+          <a class="index__buy" data-produto="shot-detox" data-track="compra" data-item="shot-detox" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Shot Detox">Comprar</a>
+        </li>
+        <li>
+          <img class="index__img" src="assets/img/perfect-beauty-sm.webp" alt="" width="236" height="412" loading="lazy">
+          <p class="index__name">Perfect Beauty Gummy <small>Hialuronic · frutas vermelhas</small></p>
+          <p class="index__price"><s>R$&nbsp;155,00</s> <b data-por-txt="perfect-beauty">R$&nbsp;00,00</b></p>
+          <a class="index__buy" data-produto="perfect-beauty" data-track="compra" data-item="perfect-beauty" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Perfect Beauty Gummy Hialuronic">Comprar</a>
+        </li>
+        <li>
+          <span class="index__img index__kit" aria-hidden="true">
+            <img src="assets/img/espuma-sm.webp" alt="" width="111" height="480" loading="lazy">
+            <img src="assets/img/ghkcu-sm.webp" alt="" width="191" height="449" loading="lazy">
+            <img src="assets/img/pdrn-sm.webp" alt="" width="207" height="480" loading="lazy">
+          </span>
+          <p class="index__name">Kit Longevité <small>Espuma + GHK-Cu + PDRN</small></p>
+          <p class="index__price"><s>R$&nbsp;337,00</s> <b data-por-txt="kit-longevite">R$&nbsp;00,00</b></p>
+          <a class="index__buy" data-produto="kit-longevite" data-track="compra" data-item="kit-longevite" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Kit Longevité">Comprar</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__in">
+    <div class="footer__top">
+      <img class="footer__logo" src="assets/img/logo-lantana-day-branco.webp" alt="Lantana Day" width="1436" height="849" loading="lazy">
+      <nav class="footer__links" aria-label="Lantana nas redes">
+        <a data-link="site" data-track="cta" data-item="rodape-site" href="https://www.farmacialantana.com.br" target="_blank" rel="noopener noreferrer">farmacialantana.com.br</a>
+        <a data-link="instagram" data-track="cta" data-item="rodape-instagram" href="https://www.instagram.com/farmacialantana/" target="_blank" rel="noopener noreferrer">@farmacialantana</a>
+      </nav>
+    </div>
+
+    <div class="footer__cols">
+      <section class="footer__col" aria-labelledby="ft-unidades">
+        <h2 class="footer__h" id="ft-unidades">Unidades</h2>
+        <address>
+          <b>Unidade Domingos Vieira</b>
+          R. Domingos Vieira, 319, loja 01, Santa Efigênia<br>CEP 30150-240 · Belo Horizonte, MG<br>
+          Seg. a sex. das 8h às 18h · sáb. das 8h às 12h<br>
+          <small>AFE: 1.35252.3 · Alvará Sanitário: 2025094935</small>
+        </address>
+        <address>
+          <b>Unidade Av. Amazonas</b>
+          Av. Amazonas, 467, 3º andar, Centro<br>CEP 30180-001 · Belo Horizonte, MG<br>
+          Seg. a sex. das 9h às 18h · sáb. das 9h às 13h
+        </address>
+        <p class="footer__small">O horário de atendimento nas lojas pode ser alterado em feriados e datas comemorativas.</p>
+      </section>
+
+      <section class="footer__col" aria-labelledby="ft-atendimento">
+        <h2 class="footer__h" id="ft-atendimento">Atendimento</h2>
+        <p>Fixo: <a href="tel:+553132414628" data-track="cta" data-item="rodape-telefone">(31) 3241-4628</a></p>
+        <p>Manipule sua fórmula (WhatsApp): <a data-wa="geral" data-track="cta" data-item="rodape-whatsapp" href="https://api.whatsapp.com/send?phone=5531992250059">(31) 99225-0059</a></p>
+        <p class="footer__iso"><svg class="trust__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 4.8 3.4 9 8 10 4.6-1 8-5.2 8-10v-6l-8-3Z"/><path d="m8.5 12 2.4 2.4 4.6-4.8"/></svg><span>Gestão da qualidade certificada <b>ISO 9001</b> · TÜV NORD Brasil</span></p>
+      </section>
+
+      <section class="footer__col" aria-labelledby="ft-legal">
+        <h2 class="footer__h" id="ft-legal">Lantana Ltda</h2>
+        <p>CNPJ: 03.915.693/0003-00</p>
+        <p>AFE: 7.21471.6 · Alvará Sanitário: 2025069502</p>
+        <p>Farmacêutica Responsável: Andrea Kamizaki Lima · CRF 12.045</p>
+      </section>
+    </div>
+
+    <p class="footer__note">Condições válidas somente em 15/12/2026, das 8h às 18h (horário de Brasília). Imagens meramente ilustrativas.</p>
+  </div>
+</footer>
+
+<!-- Barra fixa de compra no celular -->
+<div class="dock" id="dock">
+  <p class="dock__timer" data-timer-compact aria-hidden="true"></p>
+  <a class="btn btn--line-dark btn--sm" href="#ofertas" data-track="cta" data-item="dock-ver-ofertas">Ofertas</a>
+  <a class="btn btn--wa btn--sm" data-wa="geral" data-track="cta" data-item="dock-whatsapp" href="https://api.whatsapp.com/send?phone=5531992250059"><svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4Z"/></svg>Comprar pelo WhatsApp</a>
+</div>
+
+<!-- Botão flutuante de WhatsApp (computador/tablet; no celular a barra fixa já cumpre esse papel) -->
+<a class="wa-float" data-wa="geral" data-track="cta" data-item="flutuante-whatsapp" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar pelo WhatsApp">
+  <svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4Z"/></svg>
+  <span class="wa-float__txt">Comprar pelo WhatsApp</span>
+</a>
+
+<!-- Ver de perto -->
+<dialog class="zoom" id="zoom" aria-labelledby="zoom-nome">
+  <div class="zoom__in">
+    <button class="zoom__close" type="button" data-close aria-label="Fechar"><span></span></button>
+    <figure class="zoom__media" id="zoom-media"></figure>
+    <div class="zoom__info">
+      <p class="tag" id="zoom-linha"></p>
+      <h3 class="zoom__name" id="zoom-nome"></h3>
+      <p class="offer__spec" id="zoom-spec"></p>
+      <div class="zoom__detalhe" id="zoom-detalhe"></div>
+      <ul class="zoom__destaques" id="zoom-destaques"></ul>
+      <div class="deal">
+        <p class="deal__de" id="zoom-de"></p>
+        <p class="price" id="zoom-preco"></p>
+      </div>
+      <a class="btn btn--teal btn--lg" id="zoom-comprar" data-track="compra" data-origem="detalhe" href="#">Comprar <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+      <p class="zoom__ajuda">Dúvidas sobre o uso? <a data-wa="geral" data-track="cta" data-item="zoom-duvidas" href="https://api.whatsapp.com/send?phone=5531992250059">Fale com a nossa farmacêutica</a>.</p>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/config.js?v=10"></script>
+<script src="js/track.js?v=10" defer></script>
+<script src="js/main.js?v=10" defer></script>
+</body>
+</html>

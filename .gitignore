@@ -1,0 +1,14 @@
+# Nunca publicar: painel de métricas (código do servidor) e documentação interna
+painel/
+LEIA-ME.md
+# Arquivos sem uso no site
+assets/img/logo-lantana-claro.png
+# Sistema / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env
+.env.*
+.wrangler/
+node_modules/
