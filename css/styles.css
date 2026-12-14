@@ -542,6 +542,8 @@ html:not(.js) .wa-float { opacity: 1; visibility: visible; transform: none; }
   font: 600 clamp(140px, 22vw, 240px)/1 var(--f-text); letter-spacing: -.06em; color: var(--mist);
 }
 .ship__free { font: 300 italic clamp(48px, 6vw, 76px)/.95 var(--f-display); color: var(--t-700); letter-spacing: -.02em; }
+.ship__extra { margin-top: 18px; font: 400 clamp(15px, 1.4vw, 18px)/1.4 var(--f-text); color: rgba(255,255,255,.85); }
+.ship__extra b { font-weight: 600; color: #fff; }
 .ship__cond { max-width: 28ch; color: var(--ink-soft); }
 .ship__cond b { color: var(--t-900); font-weight: 600; }
 .ship__cond a { color: var(--t-700); font-weight: 500; }

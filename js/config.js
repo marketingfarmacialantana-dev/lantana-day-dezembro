@@ -24,11 +24,9 @@ window.LANTANA_DAY = {
 
   /* ---------- Frete ----------
      freteMinimoMG: valor mínimo (em reais) para frete grátis em MG.
-     AINDA NÃO INFORMADO. Enquanto for null, a página mostra
-     "em compras acima de R$ 00,00".
-     Exemplo quando confirmar:  freteMinimoMG: 250,                      */
+     Definido em 14/12/2026: R$ 600.                                     */
   freteFixoBrasil: 20,
-  freteMinimoMG: null,
+  freteMinimoMG: 600,
 
   /* ---------- Rastreamento ----------
      ga4: ID de métricas do Google Analytics 4 (ex.: 'G-ABC123XYZ').
@@ -43,8 +41,7 @@ window.LANTANA_DAY = {
 
   /* ---------- Produtos ----------
      precoDe:   preço normal, aparece RISCADO ("de R$ ...").
-     precoPor:  preço do Lantana Day. AINDA NÃO DEFINIDO: enquanto for null,
-                a página mostra "por R$ 00,00". Ex.: precoPor: 98.90,
+     precoPor:  preço do Lantana Day (definido em 14/12/2026).
      resumo:    frase curta que aparece no cartão do produto.
      detalhe:   parágrafos da janela "ver de perto".
      destaques: tópicos da janela "ver de perto".
@@ -53,7 +50,7 @@ window.LANTANA_DAY = {
   produtos: {
     'okralin': {
       nome: 'Okralin', linha: 'Manipulados', linhaCor: 'manip', spec: '600 mg · 30 cápsulas',
-      precoDe: 126.90, precoPor: null,
+      precoDe: 126.90, precoPor: 98.90,
       resumo: 'Extrato de quiabo que ajuda no equilíbrio da glicemia e na saciedade.',
       detalhe: [
         'O Okralin® é um extrato padronizado do fruto do quiabo (Abelmoschus esculentus), manipulado pela Lantana em cápsulas de 600 mg. É usado como aliado no equilíbrio da glicemia e no controle da saciedade, para quem busca uma rotina alimentar mais equilibrada.',
@@ -65,7 +62,7 @@ window.LANTANA_DAY = {
     },
     'santenergy-30': {
       nome: 'Santenergy · 30 unidades', linha: 'Manipulados', linhaCor: 'manip', spec: 'Sant Energy Drink · 30 sachês',
-      precoDe: 298.90, precoPor: null,
+      precoDe: 298.90, precoPor: 239.90,
       resumo: 'Bebida energética em sachê para mais energia e disposição.',
       detalhe: [
         'O Sant Energy Drink é uma bebida energética manipulada pela Lantana, em sachês individuais. É só dissolver um sachê em água para ter mais energia e disposição, na correria do dia a dia ou antes do treino.',
@@ -77,7 +74,7 @@ window.LANTANA_DAY = {
     },
     'santenergy-15': {
       nome: 'Santenergy · 15 unidades', linha: 'Manipulados', linhaCor: 'manip', spec: 'Sant Energy Drink · 15 sachês',
-      precoDe: 181.90, precoPor: null,
+      precoDe: 181.90, precoPor: 149.90,
       resumo: 'Bebida energética em sachê para mais energia e disposição.',
       detalhe: [
         'O Sant Energy Drink é uma bebida energética manipulada pela Lantana, em sachês individuais. É só dissolver um sachê em água para ter mais energia e disposição, na correria do dia a dia ou antes do treino.',
@@ -89,7 +86,7 @@ window.LANTANA_DAY = {
     },
     'pool-enzimas': {
       nome: 'Pool de Enzimas', linha: 'Manipulados', linhaCor: 'manip', spec: 'Digestivas · 30 unidades',
-      precoDe: 124.90, precoPor: null,
+      precoDe: 124.90, precoPor: 89.90,
       resumo: 'Enzimas digestivas para mais leveza depois das refeições.',
       detalhe: [
         'Combinação de enzimas digestivas que auxiliam o organismo a quebrar proteínas, carboidratos e gorduras dos alimentos.',
@@ -101,7 +98,7 @@ window.LANTANA_DAY = {
     },
     'shot-detox': {
       nome: 'Shot Detox', linha: 'Lantana Nutrition', linhaCor: 'nutri', spec: 'Green Lanfit · sabor abacaxi com hortelã',
-      precoDe: 149.90, precoPor: null,
+      precoDe: 149.90, precoPor: 89.90,
       resumo: 'Shot verde em pó, prático para começar o dia cuidando de você.',
       detalhe: [
         'Suplemento alimentar em pó da linha Lantana Nutrition para preparar um shot verde, sabor abacaxi com hortelã.',
@@ -113,7 +110,7 @@ window.LANTANA_DAY = {
     },
     'perfect-beauty': {
       nome: 'Perfect Beauty Gummy Hialuronic', linha: 'Lantana Nutrition', linhaCor: 'nutri', spec: 'Sabor frutas vermelhas · 30 gomas',
-      precoDe: 155.00, precoPor: null,
+      precoDe: 155.00, precoPor: 99.90,
       resumo: 'Gomas com ácido hialurônico para pele, cabelos e unhas.',
       detalhe: [
         'Suplemento alimentar em gomas da linha Lantana Nutrition com ácido hialurônico, para quem quer cuidar da beleza de dentro para fora: pele, cabelos e unhas.',
@@ -125,7 +122,7 @@ window.LANTANA_DAY = {
     },
     'kit-longevite': {
       nome: 'Kit Longevité', linha: 'Lantana Longevité', linhaCor: 'longe', spec: 'Espuma Calmante + GHK-Cu + PDRN',
-      precoDe: 337.00, precoPor: null,
+      precoDe: 337.00, precoPor: 229.90,
       resumo: 'Limpar, reparar e devolver o viço à pele em três passos.',
       detalhe: [
         'O Kit Longevité reúne três produtos da linha Lantana Longevité que se completam numa rotina de cuidado com a pele: primeiro a limpeza suave, depois a reparação e, por fim, o viço e a luminosidade.',
