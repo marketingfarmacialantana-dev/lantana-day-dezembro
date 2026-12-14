@@ -28,8 +28,8 @@
   <link rel="preload" href="assets/fonts/Sora-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/fonts/Conso-LightItalic.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/img/okralin-sm.webp" as="image" type="image/webp">
-  <link rel="stylesheet" href="css/styles.css?v=14">
-  <script src="js/boot.js?v=14"></script>
+  <link rel="stylesheet" href="css/styles.css?v=15">
+  <script src="js/boot.js?v=15"></script>
 </head>
 <body>
 <a class="skip" href="#ofertas">Pular para as ofertas</a>
@@ -89,7 +89,6 @@
       <!-- Produtos em cascata (decorativos; cada um leva à sua oferta) -->
       <div class="cascade" id="cascade" aria-hidden="true">
         <a class="cascade__item" href="#okralin" tabindex="-1" data-track="produto" data-item="okralin" data-origem="hero" data-k=".95"><span class="cascade__float"><img src="assets/img/okralin-sm.webp" alt="" width="242" height="436" fetchpriority="high"></span></a>
-        <a class="cascade__item" href="#santenergy" tabindex="-1" data-track="produto" data-item="santenergy-30" data-origem="hero" data-k=".72"><span class="cascade__float"><img src="assets/img/santenergy-30-sm.webp" alt="" width="407" height="369" fetchpriority="high"></span></a>
         <a class="cascade__item" href="#perfect-beauty" tabindex="-1" data-track="produto" data-item="perfect-beauty" data-origem="hero" data-k=".92"><span class="cascade__float"><img src="assets/img/perfect-beauty-sm.webp" alt="" width="236" height="412" fetchpriority="high"></span></a>
         <a class="cascade__item" href="#kit-longevite" tabindex="-1" data-track="produto" data-item="kit-longevite" data-origem="hero" data-k=".92"><span class="cascade__float"><img src="assets/img/pdrn-sm.webp" alt="" width="207" height="480"></span></a>
         <a class="cascade__item" href="#pool-de-enzimas" tabindex="-1" data-track="produto" data-item="pool-enzimas" data-origem="hero" data-k=".95"><span class="cascade__float"><img src="assets/img/pool-enzimas-sm.webp" alt="" width="244" height="436"></span></a>
@@ -149,27 +148,17 @@
           <p class="tag"><span class="dot dot--manip"></span>Manipulados · <span class="offer__num">02</span></p>
           <h3 class="offer__name" id="santenergy-nome">Santenergy</h3>
           <p class="offer__desc">Bebida energética em sachê para mais energia e disposição.</p>
-          <button class="more" type="button" data-zoom="santenergy-30" data-track="produto" data-item="santenergy-30" data-origem="saiba-mais">Saiba mais sobre o produto</button>
-          <p class="offer__spec">Escolha a quantidade:</p>
+          <button class="more" type="button" data-zoom="santenergy-15" data-track="produto" data-item="santenergy-15" data-origem="saiba-mais">Saiba mais sobre o produto</button>
         </div>
-        <div class="duo" role="list">
-          <div class="duo__opt" role="listitem">
-            <button class="stage stage--manip stage--wide" type="button" data-zoom="santenergy-30" data-track="produto" data-item="santenergy-30" data-origem="vitrine" aria-label="Ver Santenergy 30 unidades de perto">
-              <span class="stage__qty" aria-hidden="true">30</span>
-              <img class="stage__img" src="assets/img/santenergy-30-sm.webp" srcset="assets/img/santenergy-30-sm.webp 407w, assets/img/santenergy-30.webp 815w" sizes="(min-width: 960px) 24vw, 80vw" alt="Sachês Sant Energy Drink, embalagem com 30 sachês" width="407" height="369" loading="lazy">
-            </button>
-            <p class="duo__qty"><b>30</b> unidades</p>
-            <div class="deal"><p class="deal__de">de <s>R$&nbsp;298,90</s></p><p class="price" data-por="santenergy-30" aria-label="por R$ 239,90"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">239</span><span class="price__cents">,90</span></p></div>
-            <a class="btn btn--teal" data-produto="santenergy-30" data-track="compra" data-item="santenergy-30" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar 30 un. <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
-          </div>
-          <div class="duo__opt" role="listitem">
+        <div class="duo duo--solo">
+          <div class="duo__opt">
             <button class="stage stage--manip stage--wide" type="button" data-zoom="santenergy-15" data-track="produto" data-item="santenergy-15" data-origem="vitrine" aria-label="Ver Santenergy 15 unidades de perto">
               <span class="stage__qty" aria-hidden="true">15</span>
               <img class="stage__img" src="assets/img/santenergy-15-sm.webp" srcset="assets/img/santenergy-15-sm.webp 498w, assets/img/santenergy-15.webp 997w" sizes="(min-width: 960px) 24vw, 80vw" alt="Sachês Sant Energy Drink, embalagem com 15 sachês" width="498" height="307" loading="lazy">
             </button>
-            <p class="duo__qty"><b>15</b> unidades</p>
+            <p class="duo__qty"><b>15</b> sachês</p>
             <div class="deal"><p class="deal__de">de <s>R$&nbsp;181,90</s></p><p class="price" data-por="santenergy-15" aria-label="por R$ 149,90"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">149</span><span class="price__cents">,90</span></p></div>
-            <a class="btn btn--teal" data-produto="santenergy-15" data-track="compra" data-item="santenergy-15" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar 15 un. <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+            <a class="btn btn--teal" data-produto="santenergy-15" data-track="compra" data-item="santenergy-15" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
           </div>
         </div>
       </article>
@@ -322,14 +311,8 @@
           <a class="index__buy" data-produto="okralin" data-track="compra" data-item="okralin" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Okralin">Comprar</a>
         </li>
         <li>
-          <img class="index__img" src="assets/img/santenergy-30-sm.webp" alt="" width="407" height="369" loading="lazy">
-          <p class="index__name">Santenergy <small>30 unidades</small></p>
-          <p class="index__price"><s>R$&nbsp;298,90</s> <b data-por-txt="santenergy-30">R$&nbsp;239,90</b></p>
-          <a class="index__buy" data-produto="santenergy-30" data-track="compra" data-item="santenergy-30" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Santenergy 30 unidades">Comprar</a>
-        </li>
-        <li>
           <img class="index__img" src="assets/img/santenergy-15-sm.webp" alt="" width="498" height="307" loading="lazy">
-          <p class="index__name">Santenergy <small>15 unidades</small></p>
+          <p class="index__name">Santenergy <small>15 sachês</small></p>
           <p class="index__price"><s>R$&nbsp;181,90</s> <b data-por-txt="santenergy-15">R$&nbsp;149,90</b></p>
           <a class="index__buy" data-produto="santenergy-15" data-track="compra" data-item="santenergy-15" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Santenergy 15 unidades">Comprar</a>
         </li>
@@ -446,8 +429,8 @@
   </div>
 </dialog>
 
-<script src="js/config.js?v=14"></script>
-<script src="js/track.js?v=14" defer></script>
-<script src="js/main.js?v=14" defer></script>
+<script src="js/config.js?v=15"></script>
+<script src="js/track.js?v=15" defer></script>
+<script src="js/main.js?v=15" defer></script>
 </body>
 </html>

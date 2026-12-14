@@ -444,6 +444,7 @@ html:not(.js) .wa-float { opacity: 1; visibility: visible; transform: none; }
 /* Santenergy: duas quantidades lado a lado */
 .offer__head { display: grid; gap: 6px; }
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.duo--solo { grid-template-columns: 1fr; max-width: 460px; }
 .duo__opt {
   display: grid; align-content: start; justify-items: start; gap: 6px;
   padding-bottom: 4px;
