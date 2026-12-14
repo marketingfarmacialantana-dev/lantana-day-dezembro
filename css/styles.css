@@ -298,6 +298,28 @@ html:not(.js) .wa-float { opacity: 1; visibility: visible; transform: none; }
 .hero__scroll { display: none; }
 
 /* =====================================================================
+   FAIXA 15% (compras acima de R$ 200)
+   ===================================================================== */
+.promo15 { background: var(--t-700); color: var(--white); padding: clamp(28px, 4vw, 44px) var(--gutter); }
+.promo15__in {
+  max-width: 1180px; margin: 0 auto;
+  display: flex; align-items: center; gap: clamp(18px, 3vw, 44px); flex-wrap: wrap;
+}
+.promo15__num { display: flex; align-items: flex-start; gap: 6px; line-height: .8; }
+.promo15__num span { font: 300 italic clamp(72px, 9vw, 120px)/.8 var(--f-display); letter-spacing: -.04em; }
+.promo15__num small { font: 600 clamp(13px, 1.3vw, 16px)/1.05 var(--f-text); letter-spacing: .14em; text-transform: uppercase; margin-top: .4em; }
+.promo15__txt { flex: 1 1 320px; padding-left: clamp(0px, 3vw, 44px); border-left: 1px solid rgba(255, 255, 255, .35); }
+.promo15__t { font: 600 clamp(22px, 2.6vw, 34px)/1.12 var(--f-text); letter-spacing: -.02em; }
+.promo15__t b { font: 300 italic 1.15em/1 var(--f-display); letter-spacing: 0; }
+.promo15__s { margin-top: 8px; font: 400 14px/1.4 var(--f-text); letter-spacing: .04em; color: rgba(255, 255, 255, .82); }
+.promo15__btn { flex: none; }
+@media (max-width: 720px) {
+  .promo15__in { gap: 14px 18px; }
+  .promo15__txt { border-left: 0; padding-left: 0; flex-basis: 60%; }
+  .promo15__btn { width: 100%; justify-content: center; }
+}
+
+/* =====================================================================
    VITRINE
    ===================================================================== */
 .offers {
