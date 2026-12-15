@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roleta Lantana Day</title>
+<link rel="icon" type="image/png" href="assets/icone-lantana-vazado.png">
+<style>
+@font-face{font-family:Sora;src:url(assets/Sora-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Sora;src:url(assets/Sora-SemiBold.ttf) format("truetype");font-weight:600 900;font-display:swap}
+:root{color-scheme:dark;--g:#3fd3d2;--gold:#ffd166;--ink:#F3FBFB;--mut:#A9CFD1;--bg:#05363b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 40%,#0a4a50,var(--bg) 70%);color:var(--ink);font:16px/1.5 Sora,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px 16px;overflow-x:clip;text-align:center}
+img.logo{height:clamp(60px,12vh,110px);width:auto}
+h1{margin:0;font-size:clamp(26px,5vw,40px);line-height:1.05;font-weight:800}
+.roleta{position:relative;width:min(440px,86vw)}
+.point{position:absolute;top:-10px;left:50%;transform:translateX(-50%);z-index:5;font-size:38px;color:var(--gold);line-height:1;text-shadow:0 2px 6px rgba(0,0,0,.5)}
+#wheel{transition:transform 4.6s cubic-bezier(.17,.67,.2,1);border-radius:50%;box-shadow:0 8px 40px rgba(0,0,0,.4);display:block;width:100%;height:auto}
+#res{font-size:clamp(20px,4vw,28px);font-weight:800;color:var(--g);min-height:1.5em}
+button{font:inherit;font-weight:800;font-size:18px;background:var(--gold);color:#3a2a00;border:0;border-radius:999px;padding:14px 40px;min-height:52px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+button:disabled{opacity:.6;cursor:default}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+.conf{position:absolute;width:9px;height:14px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg)}}
+@media (prefers-reduced-motion:reduce){#wheel{transition:none}.conf{display:none}}
+</style></head><body>
+<img class="logo" src="assets/logo-lantana-day-branco.webp" alt="Lantana Day" width="1436" height="849">
+<h1>Roleta Lantana Day</h1>
+<div class="roleta"><div class="point">▼</div><div id="w"></div></div>
+<div id="res" aria-live="polite">Boa sorte! 🍀</div>
+<button id="spin" type="button">GIRAR 🎡</button>
+<div class="confetti" id="confetti"></div>
+<script>{
+const $=s=>document.querySelector(s);
+const ROLETA=["PIX R$ 20","PIX R$ 30","Black Lantana","Brinde surpresa","Vale-compras C&A","Roda novamente","Longevité GHK-Cu"];
+const ROLAB=["PIX R$ 20","PIX R$ 30","Black Lantana","Surpresa","Vale C&A","Roda de novo","GHK-Cu"];
+const ROLCOR=["#11BFBE","#E3A81E","#0E1312","#D6362B","#0B8B8A","#7FA9A0","#C98A14"];
+const RODA="Roda novamente";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const n=ROLETA.length,cx=150,cy=150,r=146;let s='';
+for(let i=0;i<n;i++){const a0=i/n*2*Math.PI-Math.PI/2,a1=(i+1)/n*2*Math.PI-Math.PI/2,am=(a0+a1)/2,tx=cx+r*.62*Math.cos(am),ty=cy+r*.62*Math.sin(am);
+ s+=`<path d="M${cx} ${cy} L${(cx+r*Math.cos(a0)).toFixed(1)} ${(cy+r*Math.sin(a0)).toFixed(1)} A${r} ${r} 0 0 1 ${(cx+r*Math.cos(a1)).toFixed(1)} ${(cy+r*Math.sin(a1)).toFixed(1)} Z" fill="${ROLCOR[i]}" stroke="#fff" stroke-width="2"/><text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" fill="#fff" font-family="Sora,sans-serif" font-size="11" font-weight="800" text-anchor="middle" transform="rotate(${(am*180/Math.PI+90).toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)})">${esc(ROLAB[i])}</text>`}
+$("#w").innerHTML=`<svg id="wheel" viewBox="0 0 300 300" role="img" aria-label="Roleta de prêmios">${s}<circle cx="150" cy="150" r="22" fill="#0E1312" stroke="#ffd166" stroke-width="3"/></svg>`;
+let spinning=false,rot=0;
+function confetti(){const c=$("#confetti"),cols=["#11BFBE","#E3A81E","#D6362B","#0E1312","#fff"];
+ for(let i=0;i<60;i++){const d=document.createElement("div");d.className="conf";d.style.left=Math.random()*100+"vw";d.style.background=cols[i%5];d.style.animationDuration=2+Math.random()*2+"s";d.style.top=-10-Math.random()*20+"vh";c.appendChild(d);setTimeout(()=>d.remove(),4200)}}
+$("#spin").onclick=()=>{if(spinning)return;spinning=true;$("#spin").disabled=true;$("#res").textContent="Girando…";
+ const pick=Math.floor(Math.random()*n),seg=360/n;
+ rot+=360*6+((360-(pick*seg+seg/2))-(rot%360)+360)%360;
+ $("#wheel").style.transform=`rotate(${rot}deg)`;
+ setTimeout(()=>{spinning=false;$("#spin").disabled=false;$("#res").textContent=ROLETA[pick]===RODA?"🔄 Roda novamente! Gira de novo!":"🎉 "+ROLETA[pick]+"!";confetti()},4700)};
+}</script>
+</body></html>
