@@ -41,7 +41,7 @@
   });
 
   /* ---------- Cronômetro: começa em → termina em → encerrado ----------
-     Conta até o início (antes de 15/12 8h) e depois até o fim (18h).
+     Conta até o início (antes de 15/12 8h) e depois até o fim (20h).
      Usa o relógio de quem está vendo, comparado ao horário de Brasília do config. */
   const timers = document.querySelectorAll('[data-timer]');
   const compacto = document.querySelector('[data-timer-compact]');
@@ -51,8 +51,8 @@
     const dois = (n) => String(n).padStart(2, '0');
     const ROTULO = { antes: 'Começa em', agora: 'Acontecendo agora · termina em', fim: 'O Lantana Day de 15/12 foi encerrado' };
     const SR = {
-      antes: 'Promoção somente em 15 de dezembro, das 8h às 18h. Ainda não começou.',
-      agora: 'Promoção acontecendo agora, até as 18h de 15 de dezembro.',
+      antes: 'Promoção somente em 15 de dezembro, das 8h às 20h. Ainda não começou.',
+      agora: 'Promoção acontecendo agora, até as 20h de 15 de dezembro.',
       fim: 'Promoção encerrada.'
     };
     let ultimoEstado = '';

@@ -13,7 +13,7 @@ window.LANTANA_DAY = {
      "encerrada" conforme o relógio de quem está vendo.                   */
   promo: {
     inicio: '2026-12-15T08:00:00-03:00',
-    fim:    '2026-12-15T18:00:00-03:00'
+    fim:    '2026-12-15T20:00:00-03:00'
   },
 
   /* ---------- Contato ---------- */
